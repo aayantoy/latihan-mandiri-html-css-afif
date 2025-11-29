@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+    padding: 30px;
+    margin-left: 5px;
+    
+}
+
+header, footer {
+    background: #37684ac5;
+    color: #ffffff;
+    padding: 10px 0;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+body p, body h1, body ul {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+body img {
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 35%;
+    margin-top: 20px;
+}
+
+body ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+header nav {
+    text-align: right;
+    margin: 0px;
+    margin-right: 20px;
+}
+
+.logo {
+    border-radius: 0%;
+    align-items: left;
+}
+    
+.cp {
+    color: #37684ac5;
+}
+
+.formulir {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.kotakan input,.kotakan textarea {
+    display: flax;
+    border-radius: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+.tombol-kirim {
+    display: inline-block;
+    background-color: #d35400;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.tombol-kirim:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+.logo {
+    width: 90px; /* Logo kecilin lagi pas di pojok */
+    margin: 0;   /* Hapus margin lama */
+    border-radius: 50%; /* Bikin logo bulat */
+    margin-right: 0%; /* Kasih jarak antara logo dan teks */
+    vertical-align: middle;
+}
+
+.navi a {
+    margin-left: 20px; /* Jarak antar link navigasi */
+    font-weight: bold; /* Bikin teks navigasi tebal */
+}
