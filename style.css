@@ -30,6 +30,12 @@ body p, body h1, body ul {
     text-align: justify;
 }
 
+body h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
 body img {
     display: block;
     margin: 0 auto 20px;
@@ -102,4 +108,89 @@ header nav {
 .navi a {
     margin-left: 20px; /* Jarak antar link navigasi */
     font-weight: bold; /* Bikin teks navigasi tebal */
+}
+
+.tombolkeatas {
+    display: inline-block;
+    background-color: #37684ac5;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.tombolkeatas:hover {
+    background-color: #274e63;
+    transform: scale(1.05);
+}
+
+footer p {
+    text-align: center;
+}
+
+.hobi img {
+    width: 160px;
+    margin: 30px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 0px #2c3e50;
+}
+
+.hobi {
+    background-color: rgb(224, 222, 222);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.mancing {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.hobi h3 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.ngonten {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.makan {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.saya {
+    border-radius: 50%;
+    box-shadow: 10px 10px 0px #2c3e50;   
+}
+
+.saya:hover {
+    transform: scale(1.25);
+    transition: 0.3s;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.navi a:hover {
+    color: #161616;
+    transform: scale(1.25);
+    transition: 0.3s;
+}
+
+.hobi img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
 }
